@@ -1,0 +1,6 @@
+Cloud cost optimize করতে আমরা পরে এই ৫টা step নিয়েছিলাম:
+ 1. Monitoring: প্রতি service-এর cost metric CloudWatch এ log করা।
+ 2. Alerts: threshold cross করলে Slack alert।
+ 3. Tagging: প্রতিটা resource কে project-owner-tag দেওয়া।
+ 4. Cleanup: idle volume, unattached IP weekly delete।
+ 5. Review: প্রতি মাসে architecture-level audit।
